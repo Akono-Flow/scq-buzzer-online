@@ -13689,7 +13689,7 @@
     "Round": "5",
     "Match": "59",
     "Subject": "Spanish",
-    "Question": "What is the English translation for yo no sabía que habías venido ayer?",
+    "Question": "What is the English translation for <es>yo no sabía que habías venido ayer</es>?",
     "Answer": "I didn't know you had come yesterday.",
     "Section": "buzzer"
   },
@@ -13891,7 +13891,7 @@
     "Round": "5",
     "Match": "60",
     "Subject": "Spanish",
-    "Question": "What is the English translation for la mañana será otro día?",
+    "Question": "What is the English translation for <es>la mañana será otro día</es>?",
     "Answer": "Tomorrow will be another day",
     "Section": "buzzer"
   },
@@ -13990,7 +13990,7 @@
     "Round": "5",
     "Match": "61",
     "Subject": "Spanish",
-    "Question": "Give the English translation for this sentence Hace mucho frío afuera.",
+    "Question": "Give the English translation for this sentence <es>Hace mucho frío afuera</es>.",
     "Answer": "It is very cold outside",
     "Section": "buzzer"
   },
@@ -14177,7 +14177,7 @@
     "Round": "5",
     "Match": "62",
     "Subject": "Spanish",
-    "Question": "What is the English translation for después de estudiar cené con amigos?",
+    "Question": "What is the English translation for <es>después de estudiar cené con amigos</es>?",
     "Answer": "After studying, I had dinner with friends",
     "Section": "buzzer"
   },
@@ -14497,7 +14497,7 @@
     "Match": "63",
     "Subject": "Spanish",
     "Question": "How do you say in Spanish \"Close the window please\"?",
-    "Answer": "Cierra la ventana, por favor",
+    "Answer": "<es>Cierra la ventana, por favor</es>",
     "Section": "buzzer"
   },
   {
@@ -14628,7 +14628,7 @@
     "Round": "-1",
     "Match": "64",
     "Subject": "Spanish",
-    "Question": "What is the English translation for Fui a la iglesia el domingo pasado?",
+    "Question": "What is the English translation for <es>fui a la iglesia el domingo pasado</es>?",
     "Answer": "I went to church last Sunday",
     "Section": "buzzer"
   },
