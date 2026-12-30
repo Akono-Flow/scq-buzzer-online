@@ -13353,7 +13353,7 @@
     "Round": "5",
     "Match": "58",
     "Subject": "French",
-    "Question": "What is the English translation for On dirait qu'il va pleuvoir?",
+    "Question": "What is the English translation for <fr>On dirait qu'il va pleuvoir</fr>?",
     "Answer": "It looks like it's going to rain",
     "Section": "buzzer"
   },
@@ -13612,7 +13612,7 @@
     "Round": "5",
     "Match": "59",
     "Subject": "French",
-    "Question": "What is the English translation for Vingt-quatre heures?",
+    "Question": "What is the English translation for <fr>Vingt-quatre heures</fr>?",
     "Answer": "Twenty four hours",
     "Section": "buzzer"
   },
@@ -13801,7 +13801,7 @@
     "Round": "5",
     "Match": "60",
     "Subject": "French",
-    "Question": "Give the meaning of the verb form se plaindre",
+    "Question": "Give the meaning of the verb form <fr>se plaindre</fr>",
     "Answer": "To complain",
     "Section": "buzzer"
   },
@@ -14518,7 +14518,7 @@
     "Round": "-1",
     "Match": "63",
     "Subject": "French",
-    "Question": "What is the English translation for Je suis allé à la plage samedi?",
+    "Question": "What is the English translation for <fr>Je suis allé à la plage samedi</fr>?",
     "Answer": "I went to the beach on Saturday",
     "Section": "buzzer"
   },
@@ -14727,7 +14727,7 @@
     "Round": "-1",
     "Match": "64",
     "Subject": "French",
-    "Question": "Translate to English the following sentence: J'ai rendu mes devoirs",
+    "Question": "Translate to English the following sentence: <fr>J'ai rendu mes devoirs</fr>",
     "Answer": "I've handed in my homework",
     "Section": "buzzer"
   },
@@ -14837,7 +14837,7 @@
     "Round": "6",
     "Match": "65",
     "Subject": "French",
-    "Question": "What is the English translation for Tu dois faire attention en traversant la rue?",
+    "Question": "What is the English translation for <fr>Tu dois faire attention en traversant la rue</fr>?",
     "Answer": "You must be careful when crossing the street",
     "Section": "buzzer"
   },
